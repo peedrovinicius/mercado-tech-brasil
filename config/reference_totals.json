@@ -93,5 +93,15 @@
     "desligamentos": 2093132,
     "saldo": 121305,
     "note": "Totais da competência corrente publicados oficialmente pelo MTE em 04/11/2026. A referência ainda exige reconciliação com o microdado MOV; ajustes posteriores são tratados em FOR e EXC."
+  },
+  "202610": {
+    "source": "Ministério do Trabalho e Emprego: Novo Caged, outubro de 2026",
+    "source_url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/brasil-gera-1-26-milhao-de-empregos-formais-de-janeiro-a-outubro-de-2026",
+    "published_at": "2026-11-30",
+    "reference_kind": "published_monthly_mov",
+    "admissoes": 2107702,
+    "desligamentos": 2104431,
+    "saldo": 3271,
+    "note": "Totais oficiais da competência corrente; reconciliação com MOV e validação de FOR/EXC pendentes. Não autoriza publicação nem ampliação da cobertura."
   }
 }
